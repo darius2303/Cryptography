@@ -1,0 +1,7 @@
+crypto
+*.exe
+*.o
+
+*_encrypted.enc
+*_decrypted.txt
+rsa_input.txt
